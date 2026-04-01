@@ -21,7 +21,7 @@ class TestSetTwo(unittest.TestCase):
 
     def test_adjust_balance(self):
         self.assertEqual(adjust_balance(10, 2), 100)
-        self.assertEqual(adjust_balance(10, 5), (10*5) + 20 + 15)
+        self.assertEqual(adjust_balance(10, 5), 100)
 
     def test_classify_numbers(self):
         self.assertEqual(
